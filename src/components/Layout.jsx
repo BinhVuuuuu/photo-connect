@@ -9,7 +9,7 @@ export default function Layout() {
 
   return (
     <div className="app-bg">
-      <header className="max-w-7xl mx-auto px-4 py-8">
+      <header className="page-container py-8">
 
         {/* Thanh trên cùng */}
         <div className="flex justify-between items-center mb-6">
@@ -65,7 +65,7 @@ export default function Layout() {
 
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 pb-12">
+      <main className="page-container pb-12">
         <Outlet />
       </main>
     </div>
