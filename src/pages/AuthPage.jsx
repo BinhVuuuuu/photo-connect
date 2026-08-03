@@ -143,8 +143,7 @@ export default function AuthPage() {
               required
             />
 
-            <br />
-            <br />
+            
 
             <label className="theme-label">
               Mật khẩu
@@ -206,9 +205,6 @@ export default function AuthPage() {
               required
             />
 
-            <br />
-            <br />
-
             <label className="theme-label">
               Email
             </label>
@@ -222,8 +218,7 @@ export default function AuthPage() {
               required
             />
 
-            <br />
-            <br />
+            
 
             <label className="theme-label">
               Mật khẩu
@@ -238,8 +233,7 @@ export default function AuthPage() {
               required
             />
 
-            <br />
-            <br />
+            
 
             <label className="theme-label">
               Xác nhận mật khẩu
