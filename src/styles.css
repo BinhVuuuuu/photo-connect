@@ -171,6 +171,22 @@ select{
 
 }
 
+.logo-title{
+
+    text-align:center;
+
+    font-size:64px;
+
+    font-weight:900;
+
+    color:#111827;
+
+    margin-bottom:40px;
+
+    letter-spacing:-2px;
+
+}
+
 /* =========================================================
    SPACING
 ========================================================= */

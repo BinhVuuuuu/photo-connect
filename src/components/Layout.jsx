@@ -40,7 +40,7 @@ export default function Layout() {
         </div>
 
         {/* Logo */}
-        <h1 className="text-center text-5xl md:text-6xl font-bold theme-title mb-8">
+        <h1 className="logo-title">
           📸 PHOTO CONNECT
         </h1>
 
