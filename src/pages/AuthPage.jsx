@@ -81,41 +81,26 @@ export default function AuthPage() {
           "linear-gradient(135deg,#4f46e5,#7c3aed,#9333ea)",
       }}
     >
-      <div
-        className="card-light"
-        style={{
-          width: "430px",
-          padding: "40px",
-          borderRadius: "24px",
-        }}
-      >
-        <h1
-          className="title-main"
-          style={{
-            textAlign: "center",
-            marginBottom: 10,
-          }}
-        >
-          📸 PHOTO CONNECT
-        </h1>
+      <div className="auth-card">
+        <div className="auth-logo">
 
-        <p
-          style={{
-            textAlign: "center",
-            color: "#666",
-            marginBottom: 30,
-          }}
-        >
-          Tìm kiếm thợ chụp ảnh gần bạn
-        </p>
+    <div className="logo-icon">
+        📸
+    </div>
+
+    <h1>
+        PHOTO CONNECT
+    </h1>
+
+    <p>
+        Tìm kiếm thợ chụp ảnh gần bạn
+    </p>
+
+</div>
 
         {/* TAB */}
         <div
-          style={{
-            display: "flex",
-            gap: 10,
-            marginBottom: 25,
-          }}
+          className="auth-tabs"
         >
           <button
             className="menu-btn"
@@ -175,12 +160,9 @@ export default function AuthPage() {
             />
 
             <button
-              className="menu-btn"
-              style={{
-                width: "100%",
-                marginTop: 25,
-              }}
-            >
+              type="submit"
+              className="menu-btn auth-submit"
+              >
               Đăng nhập
             </button>
 
