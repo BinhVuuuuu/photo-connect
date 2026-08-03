@@ -1,5 +1,6 @@
 import { useState } from "react";
 import toast from "react-hot-toast";
+
 import {
   CITIES,
   EXPERIENCE_LEVELS,
@@ -13,156 +14,407 @@ export default function ContributePage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+
     setSubmitted(true);
-    toast.success("Gửi đánh giá thành công! Cảm ơn bạn đã đóng góp 💜");
-    e.currentTarget.reset();
+
+    toast.success(
+      "🎉 Cảm ơn bạn! Đóng góp đã được ghi nhận."
+    );
+
+    e.target.reset();
+
     setRating(4);
   };
 
-  const ratingLabel = (r) => {
-    if (r < 2) return "Cần cải thiện";
-    if (r < 3) return "Tạm ổn";
-    if (r < 4) return "Khá";
-    if (r < 4.5) return "Tốt";
+  const ratingLabel = (value) => {
+    if (value < 2) return "Cần cải thiện";
+    if (value < 3) return "Tạm ổn";
+    if (value < 4) return "Khá";
+    if (value < 4.5) return "Tốt";
     return "Xuất sắc";
   };
 
   return (
-    <div className="space-y-5">
-      <h2 className="section-title">Đánh giá</h2>
-      <p className="text-xl">Đóng góp thông tin thợ chụp ảnh tại đây!</p>
 
-      {submitted && (
-        <div className="card-dark p-4 text-green-300">
-          ✅ Đã ghi nhận đóng góp (demo local, chưa lưu database).
-        </div>
-      )}
+    <section className="contribute-page">
 
-      <form onSubmit={handleSubmit} className="card-dark p-6 md:p-8 space-y-5">
-        <h3 className="text-4xl font-bold text-[#8b5cf6]">
-          Thông tin thợ chụp ảnh
-        </h3>
+      <div className="contribute-form">
 
-        <div className="grid md:grid-cols-2 gap-4">
-          <Input label="Tên thợ / studio *" placeholder="VD: Nam Studio" />
-          <Select label="Thể loại chụp *" options={PHOTO_TYPES} />
-        </div>
+        <div className="section-header">
 
-        <div className="grid md:grid-cols-2 gap-4">
-          <Input label="Địa chỉ *" placeholder="VD: 123 Chùa Láng, Đống Đa" />
-          <Select label="Số năm kinh nghiệm *" options={EXPERIENCE_LEVELS} />
-        </div>
+          <span className="section-badge">
 
-        <div className="grid md:grid-cols-2 gap-4">
-          <Select label="Giá trung bình *" options={PRICE_RANGES} />
-          <Select label="Thành phố/tỉnh *" options={CITIES} />
+            PHOTO CONNECT
+
+          </span>
+
+          <h2 className="contribute-title"> 
+
+            Đóng góp thông tin
+
+          </h2>
+
+          <p>
+
+            Chia sẻ photographer bạn biết
+            để giúp cộng đồng dễ dàng tìm kiếm.
+
+          </p>
+
         </div>
 
-        {/* Rating bằng sao */}
-        <div className="rating-wrap">
-          <div className="rating-head">
-            <label className="theme-label !mb-0">Đánh giá của bạn</label>
-            <span className="rating-badge">{ratingLabel(rating)}</span>
+        {submitted && (
+
+          <div className="success-box">
+
+            ✅ Đã ghi nhận đóng góp của bạn.
+
           </div>
 
-          <div className="flex items-center justify-between">
-            <InteractiveStarRating rating={rating} setRating={setRating} />
-            <div className="rating-score">{rating.toFixed(1)}</div>
+        )}
+
+        <form
+          onSubmit={handleSubmit}
+          className="space-y-8"
+        >
+
+          <div className="form-grid">
+
+            <Input
+
+              label="Tên photographer / Studio"
+
+              placeholder="Ví dụ: Nam Studio"
+
+            />
+
+            <Select
+
+              label="Thể loại"
+
+              options={PHOTO_TYPES}
+
+            />
+
           </div>
-        </div>
 
-        <div>
-          <label className="theme-label">Đánh giá ngắn *</label>
-          <textarea
-            className="theme-field"
-            rows={5}
-            placeholder="Chia sẻ trải nghiệm của bạn về thợ chụp ảnh này..."
-            required
-          />
-        </div>
+          <div className="form-grid">
 
-        <button type="submit" className="w-full menu-btn">
-          Gửi đánh giá
-        </button>
-      </form>
-    </div>
+            <Input
+
+              label="Địa chỉ"
+
+              placeholder="123 Chùa Láng"
+
+            />
+
+            <Select
+
+              label="Kinh nghiệm"
+
+              options={EXPERIENCE_LEVELS}
+
+            />
+
+          </div>
+
+          <div className="form-grid">
+
+            <Select
+
+              label="Mức giá"
+
+              options={PRICE_RANGES}
+
+            />
+
+            <Select
+
+              label="Thành phố"
+
+              options={CITIES}
+
+            />
+
+          </div>
+
+          <div className="rating-wrap">
+
+            <div className="rating-head">
+
+              <label>
+
+                Đánh giá của bạn
+
+              </label>
+
+              <span className="rating-badge">
+
+                {ratingLabel(rating)}
+
+              </span>
+
+            </div>
+
+            <div className="rating-row">
+
+              <InteractiveStarRating
+
+                rating={rating}
+
+                setRating={setRating}
+
+              />
+
+              <span className="rating-score">
+
+                {rating.toFixed(1)}
+
+              </span>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <label className="contribute-label">
+
+              Đánh giá ngắn
+
+            </label>
+
+            <textarea
+
+              className="theme-field"
+
+              rows={6}
+
+              placeholder="Chia sẻ trải nghiệm của bạn..."
+
+              required
+
+            />
+
+          </div>
+
+          <button
+
+            type="submit"
+
+            className="submit-btn"
+
+          >
+
+            Gửi đánh giá
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
   );
+
 }
 
 function InteractiveStarRating({ rating, setRating }) {
-  // click trái sao = .5, click phải sao = .0 (ví dụ sao 4: trái=3.5, phải=4)
+
   const handleClick = (e, starIndex) => {
+
     const rect = e.currentTarget.getBoundingClientRect();
-    const isLeftHalf = e.clientX - rect.left < rect.width / 2;
-    const value = isLeftHalf ? starIndex - 0.5 : starIndex;
+
+    const isLeftHalf =
+      e.clientX - rect.left < rect.width / 2;
+
+    const value =
+      isLeftHalf
+        ? starIndex - 0.5
+        : starIndex;
+
     setRating(value);
+
   };
 
   const stars = [1, 2, 3, 4, 5].map((i) => {
+
     if (rating >= i) return 1;
+
     if (rating >= i - 0.5) return 0.5;
+
     return 0;
+
   });
 
   return (
-    <div className="flex items-center gap-2" aria-label={`Rating ${rating}`}>
-      {stars.map((fill, idx) => (
+
+    <div className="star-rating">
+
+      {stars.map((fill, index) => (
+
         <button
-          key={idx}
+
+          key={index}
+
           type="button"
-          onClick={(e) => handleClick(e, idx + 1)}
-          className="p-0 bg-transparent border-0 cursor-pointer"
-          title={`Đánh giá ${idx + 1} sao`}
+
+          className="star-btn"
+
+          onClick={(e) =>
+            handleClick(e, index + 1)
+          }
+
         >
-          <Star fill={fill} index={idx} />
+
+          <Star
+            fill={fill}
+            index={index}
+          />
+
         </button>
+
       ))}
+
     </div>
+
   );
+
 }
 
 function Star({ fill, index }) {
-  // fill: 0 | 0.5 | 1
-  const id = `star-grad-${index}-${fill}`;
+
+  const id = `star-${index}-${fill}`;
+
   const offset = `${fill * 100}%`;
 
   return (
-    <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+
+    <svg
+      width="38"
+      height="38"
+      viewBox="0 0 24 24"
+    >
+
       <defs>
+
         <linearGradient id={id}>
-          <stop offset={offset} stopColor="#facc15" />
-          <stop offset={offset} stopColor="#94a3b8" />
+
+          <stop
+            offset={offset}
+            stopColor="#FACC15"
+          />
+
+          <stop
+            offset={offset}
+            stopColor="#CBD5E1"
+          />
+
         </linearGradient>
+
       </defs>
+
       <path
+
         fill={`url(#${id})`}
+
         d="M12 2l2.83 5.74 6.33.92-4.58 4.46 1.08 6.3L12 16.97 6.34 19.42l1.08-6.3L2.84 8.66l6.33-.92L12 2z"
+
       />
+
     </svg>
+
   );
+
 }
 
-function Input({ label, placeholder }) {
+function Input({
+
+  label,
+
+  placeholder,
+
+}) {
+
   return (
-    <div>
-      <label className="theme-label">{label}</label>
-      <input required placeholder={placeholder} className="theme-field" />
+
+    <div className="form-group">
+
+      <label>
+
+        {label}
+
+      </label>
+
+      <input
+
+        required
+
+        placeholder={placeholder}
+
+        className="theme-field"
+
+      />
+
     </div>
+
   );
+
 }
 
-function Select({ label, options }) {
+function Select({
+
+  label,
+
+  options,
+
+}) {
+
   return (
-    <div>
-      <label className="theme-label">{label}</label>
-      <select required className="theme-field">
-        <option value="">Choose options</option>
-        {options.map((o) => (
-          <option key={o} value={o}>
-            {o}
+
+    <div className="form-group">
+
+      <label>
+
+        {label}
+
+      </label>
+
+      <select
+
+        required
+
+        className="theme-field"
+
+      >
+
+        <option value="">
+
+          Chọn...
+
+        </option>
+
+        {options.map((item) => (
+
+          <option
+
+            key={item}
+
+            value={item}
+
+          >
+
+            {item}
+
           </option>
+
         ))}
+
       </select>
+
     </div>
+
   );
+
 }

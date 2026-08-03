@@ -20,7 +20,9 @@ export default function PhotographerDetailPage() {
 
   return (
     <div className="space-y-4">
-      <Link className="menu-btn inline-block" to="/tim-tho">← Quay lại danh sách</Link>
+      <Link className="menu-btn back-button" to="/tim-tho">
+      ← Quay lại danh sách
+      </Link>
 
       <section className="card-light p-8">
         <h2 className="title-main">{photographer.fullName}</h2>
