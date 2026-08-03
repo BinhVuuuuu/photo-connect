@@ -31,6 +31,14 @@ body{
 
     line-height:1.6;
 
+    width:100%;
+
+    min-height:100%;
+
+    margin:0;
+
+    padding:0;
+
 }
 
 img{
@@ -71,9 +79,13 @@ select{
 
 .container{
 
-    width:min(1400px,92%);
+    width:100%;
 
-    margin:auto;
+    max-width:1400px;
+
+    margin:0 auto;
+
+    padding:0 24px;
 
 }
 
@@ -792,9 +804,13 @@ nav{
 
 .hero{
 
-    width:min(1450px,96%);
+    width:100%;
 
-    margin:30px auto;
+    max-width:1400px;
+
+    margin:0 auto;
+
+    padding:0 24px;
 
     min-height:90vh;
 
