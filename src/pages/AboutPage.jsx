@@ -1,31 +1,48 @@
 const members = [
   {
-    name: "Nguyễn Văn A",
+    name: "Trần Thị Thanh Huế",
+    studentId: "2414740035",
+    class: "Nhật 02 - BJP.S K63",
+    role: "Project Leader & UI/UX Designer",
+    image: "/team/avt1.jpg",
+    description:
+      "Phụ trách định hướng dự án, thiết kế giao diện và trải nghiệm người dùng, đảm bảo sự thống nhất của toàn bộ hệ thống.",
+  },
+  {
+    name: "Phạm Minh Thảo",
+    studentId: "2513310184",
+    class: "Anh 6 - FNB.S - K64",
     role: "Frontend Developer",
-    image: "/team/member1.jpg",
+    image: "/team/avt2.jpg",
     description:
-      "Thiết kế giao diện người dùng, phát triển các trang bằng React và tối ưu trải nghiệm người dùng.",
+      "Phát triển giao diện bằng React, xây dựng các thành phần tương tác và tối ưu trải nghiệm người dùng.",
   },
   {
-    name: "Trần Văn B",
-    role: "Backend Developer",
-    image: "/team/member2.jpg",
+    name: "Nguyễn Thị Trà My",
+    studentId: "2518810062",
+    class: "Anh 01 - ACA.S - K64",
+    role: "Backend & Database",
+    image: "/team/avt3.jpg",
     description:
-      "Thiết kế API, xử lý dữ liệu và xây dựng các chức năng của hệ thống.",
+      "Thiết kế cơ sở dữ liệu, xử lý dữ liệu và hỗ trợ xây dựng các chức năng của website.",
   },
   {
-    name: "Lê Văn C",
-    role: "Database Designer",
-    image: "/team/member3.jpg",
+    name: "Nguyễn Phương Thảo",
+    studentId: "2211610078",
+    class: "Anh 02 - Luật TMQT - K61",
+    role: "Content & Quality Assurance",
+    image: "/team/avt4.jpg",
     description:
-      "Thiết kế cơ sở dữ liệu và tối ưu việc lưu trữ, truy xuất dữ liệu.",
+      "Phụ trách nội dung, kiểm thử hệ thống và đảm bảo chất lượng trước khi triển khai.",
   },
   {
-    name: "Phạm Văn D",
-    role: "Project Manager",
-    image: "/team/member4.jpg",
+    name: "Ngô Đức Anh",
+    studentId: "2512210007",
+    class: "Anh 02 - BZM.S - K64",
+    role: "Research & Product Development",
+    image: "/team/avt5.jpg",
     description:
-      "Lên kế hoạch, quản lý tiến độ dự án và kiểm thử sản phẩm.",
+      "Nghiên cứu nhu cầu người dùng, đề xuất ý tưởng mới và phát triển các tính năng cho Photo Connect.",
   },
 ];
 
@@ -101,7 +118,46 @@ Nhóm sinh viên phát triển và hoàn thiện dự án Photo Connect.
 
 <div className="team-grid">
 
-{/* map thành viên */}
+    {members.map((member) => (
+
+        <div
+            key={member.studentId}
+            className="team-card"
+        >
+
+            <img
+                src={member.image}
+                alt={member.name}
+                className="team-avatar"
+            />
+
+            <h3 className="team-name">
+                {member.name}
+            </h3>
+
+            <p className="team-role">
+                {member.role}
+            </p>
+
+            <div className="team-info">
+
+                <p>
+                    <strong>MSSV:</strong> {member.studentId}
+                </p>
+
+                <p>
+                    {member.class}
+                </p>
+
+            </div>
+
+            <p className="team-description">
+                {member.description}
+            </p>
+
+        </div>
+
+    ))}
 
 </div>
 

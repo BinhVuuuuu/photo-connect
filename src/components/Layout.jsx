@@ -18,15 +18,10 @@ export default function Layout() {
         
           {/* Thông tin tài khoản */}
           <div className="flex items-center gap-4">
-            <div
-              className="flex items-center justify-center rounded-full px-5 py-3 font-bold"
-              style={{
-                background: "rgba(124,58,237,.15)",
-                color: "var(--text)",
-                minWidth: "160px",
-              }}
-            >
-              👋 {user?.name}
+            <div className="user-avatar-letter">
+
+              {user?.name?.charAt(0).toUpperCase()}
+
             </div>
 
             <button
