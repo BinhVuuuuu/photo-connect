@@ -103,7 +103,7 @@ export default function AuthPage() {
           className="auth-tabs"
         >
           <button
-            className="menu-btn"
+            className="purple-card"
             style={{
               flex: 1,
               opacity: isLogin ? 1 : 0.5,
@@ -114,7 +114,7 @@ export default function AuthPage() {
           </button>
 
           <button
-            className="menu-btn"
+            className="purple-card"
             style={{
               flex: 1,
               opacity: !isLogin ? 1 : 0.5,
@@ -160,7 +160,11 @@ export default function AuthPage() {
 
             <button
               type="submit"
-              className="menu-btn auth-submit"
+              className="purple-card"
+              style={{
+                width: "100%",
+                marginTop: 25,
+             }}
               >
               Đăng nhập
             </button>
@@ -249,7 +253,7 @@ export default function AuthPage() {
             />
 
             <button
-              className="menu-btn"
+              className="purple-card"
               style={{
                 width: "100%",
                 marginTop: 25,
