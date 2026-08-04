@@ -141,7 +141,7 @@ Nhóm sinh viên phát triển và hoàn thiện dự án Photo Connect.
                 {member.role}
             </p>
 
-            <div className="team-info">
+            <div className="team-desc">
 
                 <p>
                     <strong>MSSV:</strong> {member.studentId}
@@ -153,7 +153,7 @@ Nhóm sinh viên phát triển và hoàn thiện dự án Photo Connect.
 
             </div>
 
-            <p className="team-description">
+            <p className="team-desc">
                 {member.description}
             </p>
 
