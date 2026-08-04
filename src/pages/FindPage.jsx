@@ -93,13 +93,13 @@ export default function FindPage() {
 
             <div>
 
-              <span>
+              <span style={{color: "#ffffff" }}>
 
                 SEARCH RESULT
 
               </span>
 
-              <h2 className="section-title">
+              <h2 className="section-title" style={{color: "#6054d1" }}>
 
                 Tìm thấy
                 {" "}
@@ -109,7 +109,7 @@ export default function FindPage() {
 
               </h2>
 
-              <p className="section-desc">
+              <p className="section-desc" style={{color: "#ffffff" }}>
 
                 Danh sách được lọc theo
                 tiêu chí bạn đã chọn.

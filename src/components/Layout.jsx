@@ -35,7 +35,7 @@ export default function Layout() {
         </div>
 
         {/* Logo */}
-        <h1 className="logo-title">
+        <h1 className="logo-title" style={{color: "#443c8a" }}>
           📸 PHOTO CONNECT
         </h1>
 

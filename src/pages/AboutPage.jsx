@@ -52,7 +52,7 @@ export default function AboutPage() {
 
       {/* Giới thiệu */}
       <section>
-        <h2 className="section-title text-left">
+        <h2 className="section-title text-left" style={{color: "#ffffff" }}>
           Giới thiệu dự án
         </h2>
 
@@ -67,7 +67,7 @@ export default function AboutPage() {
 
       {/* Mục tiêu */}
       <section>
-        <h2 className="section-title text-left">
+        <h2 className="section-title text-left" style={{color: "#ffffff" }}>
           Mục tiêu của dự án
         </h2>
 
@@ -97,20 +97,20 @@ export default function AboutPage() {
 
 <div className="section-header">
 
-<p className="section-badge">
+<p className="section-badge" style={{color: "rgb(255, 255, 255)" }}>
 
 MEET OUR TEAM
 
 </p>
 
-<h2>
+<h2 style={{color: "#6054d1" }}>
 
 The People Behind
 Photo Connect
 
 </h2>
 
-<p>
+<p style={{color: "#ffffff" }}>
 
 Nhóm sinh viên phát triển và hoàn thiện dự án Photo Connect.
 

@@ -88,17 +88,17 @@ export default function HomePage() {
 
   <div className="section-header">
 
-    <span className="section-badge">
+    <span className="section-badge" style={{color: "#ffffff" }}>
       WHY PHOTO CONNECT?
     </span>
 
-    <h2>
+    <h2 style={{color: "#6054d1" }}>
       Everything You Need
       <br />
       To Find The Perfect Photographer
     </h2>
 
-    <p>
+    <p style={{color: "#ffffff" }}>
       Chúng tôi giúp bạn tìm kiếm nhiếp ảnh gia phù hợp
       nhanh chóng, minh bạch và đáng tin cậy.
     </p>
@@ -220,17 +220,17 @@ export default function HomePage() {
 
   <div className="section-header">
 
-    <span className="section-badge">
+    <span className="section-badge" style={{color: "#ffffff" }}>
       POPULAR PHOTOGRAPHERS
     </span>
 
-    <h2>
+    <h2 style={{color: "#6054d1" }}>
       Recommended
       <br />
       Photographers
     </h2>
 
-    <p>
+    <p style={{color: "rgb(255, 255, 255)" }}>
       Những nhiếp ảnh gia được đánh giá cao
       từ cộng đồng Photo Connect.
     </p>
@@ -404,19 +404,19 @@ Cities
 
 <div className="section-header">
 
-<span className="section-badge">
+<span className="section-badge" style={{color: "#ffffff" }}>
 
 TESTIMONIALS
 
 </span>
 
-<h2>
+<h2 style={{color: "#6054d1" }}>
 
 What Our Clients Say
 
 </h2>
 
-<p>
+<p style={{color: "#ffffff" }}>
 
 Những đánh giá từ khách hàng đã sử dụng Photo Connect.
 
