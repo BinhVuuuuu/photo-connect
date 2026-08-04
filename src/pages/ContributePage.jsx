@@ -42,12 +42,6 @@ export default function ContributePage() {
 
         <div className="section-header">
 
-          <span className="section-badge">
-
-            PHOTO CONNECT
-
-          </span>
-
           <h2 className="contribute-title"> 
 
             Đóng góp thông tin

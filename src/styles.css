@@ -2479,7 +2479,10 @@ grid-template-columns:1fr;
 
     z-index:5;
 
-    padding:80px;
+    padding-top: 1px;
+    padding-right: 80px;
+    padding-bottom: 20px;
+    padding-left: 80px;
 
 }
 
@@ -3383,7 +3386,10 @@ grid-template-columns:1fr;
 
 .search-content{
 
-padding:60px 40px;
+    padding-top: 40px !important;
+    padding-right: 80px !important;
+    padding-bottom: 70px !important;
+    padding-left: 80px !important;
 
 }
 
@@ -3420,6 +3426,10 @@ padding:40px 25px;
 .contribute-title{
 
     color:white !important;
+    font-size:72px !important;
+    font-weight:900 !important;
+    line-height:1.1 !important;
+    margin-bottom:20px !important;
 
 }
 
@@ -3478,4 +3488,14 @@ padding:40px 25px;
 .purple-card:disabled{
     opacity:.6;
     cursor:not-allowed;
+}
+
+.search-main-title{
+    font-size:72px !important;
+    font-weight:900 !important;
+    line-height:1.05 !important;
+    letter-spacing:-2px !important;
+    color:#fff !important;
+    margin-bottom:24px !important;
+    text-shadow:0 8px 30px rgba(0,0,0,.25) !important;
 }

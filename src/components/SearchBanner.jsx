@@ -36,11 +36,7 @@ export default function SearchBanner({
 
         <div className="search-title">
 
-          <span className="section-badge">
-            PHOTO CONNECT
-          </span>
-
-          <h1>
+          <h1 className="search-main-title">
             Tìm photographer phù hợp
           </h1>
 
