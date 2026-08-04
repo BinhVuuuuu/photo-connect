@@ -56,10 +56,12 @@ export default function AboutPage() {
           Giới thiệu dự án
         </h2>
 
-        <div className="card-light p-6 text-slate-700 text-xl leading-9">
+        <div className="feature-card">
+          <p>
           <strong>Photo Connect</strong> là nền tảng giúp người dùng tìm kiếm
           những thợ chụp ảnh phù hợp theo vị trí, mức giá, thể loại chụp và
           đánh giá thực tế từ cộng đồng.
+          </p>
         </div>
       </section>
 
@@ -69,7 +71,7 @@ export default function AboutPage() {
           Mục tiêu của dự án
         </h2>
 
-        <div className="grid md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {[
             "📍 Hỗ trợ tìm kiếm thợ chụp ảnh gần vị trí người dùng.",
             "📸 Lọc theo nhiều thể loại chụp khác nhau.",
@@ -80,7 +82,7 @@ export default function AboutPage() {
           ].map((item) => (
             <div
               key={item}
-              className="card-light p-5 text-slate-700 text-lg"
+              className="goal-card p-5 text-lg"
             >
               {item}
             </div>
@@ -95,11 +97,11 @@ export default function AboutPage() {
 
 <div className="section-header">
 
-<span className="section-badge">
+<p className="section-badge">
 
 MEET OUR TEAM
 
-</span>
+</p>
 
 <h2>
 

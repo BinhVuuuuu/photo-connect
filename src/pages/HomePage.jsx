@@ -266,7 +266,7 @@ export default function HomePage() {
             {p.fullName}
           </h3>
 
-          <p>
+          <p className="popular-location">
 
             📍 {p.city}
 
@@ -426,7 +426,7 @@ Những đánh giá từ khách hàng đã sử dụng Photo Connect.
 
 <div className="review-grid">
 
-<div className="review-card">
+<div className="feature-card">
 
 <div className="review-stars">
 
@@ -469,7 +469,7 @@ Wedding Photoshoot
 
 </div>
 
-<div className="review-card">
+<div className="feature-card">
 
 <div className="review-stars">
 
@@ -511,7 +511,7 @@ Graduation Photoshoot
 
 </div>
 
-<div className="review-card">
+<div className="feature-card">
 
 <div className="review-stars">
 

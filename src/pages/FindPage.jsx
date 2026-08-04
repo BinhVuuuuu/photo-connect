@@ -93,13 +93,13 @@ export default function FindPage() {
 
             <div>
 
-              <span className="section-badge">
+              <span>
 
                 SEARCH RESULT
 
               </span>
 
-              <h2>
+              <h2 className="section-title">
 
                 Tìm thấy
                 {" "}
@@ -109,7 +109,7 @@ export default function FindPage() {
 
               </h2>
 
-              <p>
+              <p className="section-desc">
 
                 Danh sách được lọc theo
                 tiêu chí bạn đã chọn.
@@ -167,15 +167,15 @@ export default function FindPage() {
 
                 </div>
 
-                <div className="photographer-content">
+                <div className="popular-content">
 
-                  <h3>
+                  <h3 >
 
                     {p.fullName}
 
                   </h3>
 
-                  <div className="photo-location">
+                  <div className="popular-location">
 
                     📍 {p.city}
 
@@ -187,13 +187,13 @@ export default function FindPage() {
 
                   <div className="photo-tags">
 
-                    <span>
+                    <span className="popular-price">
 
                       {p.priceRange}
 
                     </span>
 
-                    <span>
+                    <span className="popular-price">
 
                       {p.experience}
 
@@ -201,7 +201,7 @@ export default function FindPage() {
 
                   </div>
 
-                  <p className="photo-types">
+                  <p className="popular-location">
 
                     {p.photoTypes.join(" • ")}
 
