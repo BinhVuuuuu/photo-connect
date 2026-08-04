@@ -19,51 +19,132 @@ export default function PhotographerDetailPage() {
   }
 
   return (
-    <div className="space-y-4">
-      <Link className="menu-btn back-button" to="/tim-tho">
+  <div className="space-y-6">
+
+    <Link
+      className="menu-btn back-button"
+      to="/tim-tho"
+    >
       ← Quay lại danh sách
-      </Link>
+    </Link>
 
-      <section className="card-light p-8">
-        <h2 className="title-main">{photographer.fullName}</h2>
-        <p className="text-slate-700 text-xl mt-2">📍 {photographer.city} • {photographer.distanceKm} km</p>
-        <p className="text-slate-700 text-xl">📞 {photographer.phone}</p>
-        <p className="text-slate-700 text-xl">Kinh nghiệm: {photographer.experience}</p>
-        <p className="text-slate-700 text-xl">Mức giá: {photographer.priceRange}</p>
+    <section className="glass-detail">
 
-        <div className="mt-5">
-          <p className="font-bold text-slate-800 text-2xl">Loại ảnh chụp:</p>
-          <div className="flex flex-wrap gap-2 mt-2">
-            {photographer.photoTypes.map((t) => (
-              <span key={t} className="px-3 py-1 bg-slate-200 text-slate-700 rounded-full">{t}</span>
-            ))}
-          </div>
+      <h1 className="photographer-name">
+        {photographer.fullName}
+      </h1>
+
+      <div className="detail-info">
+
+        <p>
+          📍 {photographer.city} • {photographer.distanceKm} km
+        </p>
+
+        <p>
+          📞 {photographer.phone}
+        </p>
+
+        <p>
+          <strong>Kinh nghiệm:</strong> {photographer.experience}
+        </p>
+
+        <p>
+          <strong>Mức giá:</strong> {photographer.priceRange}
+        </p>
+
+      </div>
+
+      {/* Loại ảnh */}
+
+      <div className="detail-section">
+
+        <h2 className="section-title">
+          Loại ảnh chụp
+        </h2>
+
+        <div className="tag-list">
+
+          {photographer.photoTypes.map((t) => (
+
+            <span
+              key={t}
+              className="glass-tag"
+            >
+              {t}
+            </span>
+
+          ))}
+
         </div>
 
-        <div className="mt-6">
-          <p className="font-bold text-slate-800 text-2xl mb-2">Bảng giá (1-5 giờ):</p>
-          <div className="grid grid-cols-5 gap-2">
-            {photographer.pricingTable.map((x) => (
-              <div key={x.hours} className="border rounded-lg p-3 text-center">
-                <p className="font-bold">{x.hours} giờ</p>
-                <p>{vnd(x.priceVnd)}</p>
+      </div>
+
+      {/* Bảng giá */}
+
+      <div className="detail-section">
+
+        <h2 className="section-title">
+          Bảng giá (1 - 5 giờ)
+        </h2>
+
+        <div className="price-grid">
+
+          {photographer.pricingTable.map((x) => (
+
+            <div
+              key={x.hours}
+              className="glass-price"
+            >
+
+              <h3>{x.hours} giờ</h3>
+
+              <p>{vnd(x.priceVnd)}</p>
+
+            </div>
+
+          ))}
+
+        </div>
+
+      </div>
+
+      {/* Reviews */}
+
+      <div className="detail-section">
+
+        <h2 className="section-title">
+          Đánh giá khách hàng
+        </h2>
+
+        <div className="review-list">
+
+          {photographer.reviews.map((r, i) => (
+
+            <div
+              key={i}
+              className="review-card"
+            >
+
+              <div className="review-top">
+
+                <strong>{r.reviewer}</strong>
+
+                <span>⭐ {r.rating}</span>
+
               </div>
-            ))}
-          </div>
+
+              <p>{r.content}</p>
+
+            </div>
+
+          ))}
+
         </div>
 
-        <div className="mt-6">
-          <p className="font-bold text-slate-800 text-2xl mb-2">Reviews:</p>
-          <div className="space-y-2">
-            {photographer.reviews.map((r, i) => (
-              <div key={i} className="p-3 bg-slate-100 rounded-lg">
-                <p className="font-semibold">{r.reviewer} • ⭐ {r.rating}</p>
-                <p>{r.content}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-    </div>
-  );
+      </div>
+
+    </section>
+
+  </div>
+);
 }
